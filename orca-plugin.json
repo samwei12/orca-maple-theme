@@ -1,0 +1,49 @@
+{
+  "manifestVersion": 2,
+  "id": "maple-theme",
+  "name": "Maple Theme",
+  "version": "0.1.0",
+  "execution": "data",
+  "description": "Soft warm light and low-saturation purple-tinted dark themes for Orca, inspired by Maple for Obsidian and VS Code, with matching terminal palettes.",
+  "author": {
+    "name": "samwei12",
+    "url": "https://github.com/samwei12"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/samwei12/orca-maple-theme",
+  "homepage": "https://github.com/samwei12/orca-maple-theme",
+  "icon": "images/icon.png",
+  "cover": {
+    "path": "images/cover.png",
+    "alt": "Side-by-side preview of Maple Light and Maple Dark themes for Orca with sidebar, TypeScript syntax, terminal ANSI colors, and swatches"
+  },
+  "engines": {
+    "orca": ">=1.4.246"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "id": "maple-light",
+        "title": "Maple Light",
+        "path": "themes/maple-light.json"
+      },
+      {
+        "id": "maple-dark",
+        "title": "Maple Dark",
+        "path": "themes/maple-dark.json"
+      }
+    ],
+    "terminalThemes": [
+      {
+        "id": "maple-light",
+        "title": "Maple Light",
+        "path": "terminal/maple-light.json"
+      },
+      {
+        "id": "maple-dark",
+        "title": "Maple Dark",
+        "path": "terminal/maple-dark.json"
+      }
+    ]
+  }
+}

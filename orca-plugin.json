@@ -2,9 +2,9 @@
   "manifestVersion": 2,
   "id": "maple-theme",
   "name": "Maple Theme",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "execution": "data",
-  "description": "Soft warm light and low-saturation purple-tinted dark themes for Orca, inspired by Maple for Obsidian and VS Code, with matching terminal palettes.",
+  "description": "Warm parchment-and-sage light and atmospheric twilight-indigo dark themes for Orca, inspired by Maple for Obsidian and VS Code, with matching terminal palettes.",
   "author": {
     "name": "samwei12",
     "url": "https://github.com/samwei12"

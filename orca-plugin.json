@@ -2,14 +2,14 @@
   "manifestVersion": 2,
   "id": "maple-theme",
   "name": "Maple Theme",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "execution": "data",
-  "description": "Warm parchment-and-sage light and atmospheric twilight-indigo dark themes for Orca, inspired by Maple for Obsidian and VS Code, with matching terminal palettes.",
+  "description": "Warm parchment-and-sage light and atmospheric twilight-indigo dark themes for Orca, inspired by Maple for Obsidian and VS Code, with matching terminal palettes and bundled Maple Mono WOFF2 font.",
   "author": {
     "name": "samwei12",
     "url": "https://github.com/samwei12"
   },
-  "license": "MIT",
+  "license": "MIT AND OFL-1.1",
   "repository": "https://github.com/samwei12/orca-maple-theme",
   "homepage": "https://github.com/samwei12/orca-maple-theme",
   "icon": "images/icon.png",
@@ -18,7 +18,7 @@
     "alt": "Side-by-side preview of Maple Light and Maple Dark themes for Orca with sidebar, TypeScript syntax, terminal ANSI colors, and swatches"
   },
   "engines": {
-    "orca": ">=1.4.246"
+    "orca": ">=1.4.253"
   },
   "contributes": {
     "themes": [
@@ -43,6 +43,53 @@
         "id": "maple-dark",
         "title": "Maple Dark",
         "path": "terminal/maple-dark.json"
+      }
+    ],
+    "fonts": [
+      {
+        "family": "Maple Mono",
+        "faces": [
+          {
+            "path": "fonts/MapleMono-Regular.woff2",
+            "weight": "400",
+            "style": "normal"
+          },
+          {
+            "path": "fonts/MapleMono-Italic.woff2",
+            "weight": "400",
+            "style": "italic"
+          },
+          {
+            "path": "fonts/MapleMono-Medium.woff2",
+            "weight": "500",
+            "style": "normal"
+          },
+          {
+            "path": "fonts/MapleMono-MediumItalic.woff2",
+            "weight": "500",
+            "style": "italic"
+          },
+          {
+            "path": "fonts/MapleMono-SemiBold.woff2",
+            "weight": "600",
+            "style": "normal"
+          },
+          {
+            "path": "fonts/MapleMono-SemiBoldItalic.woff2",
+            "weight": "600",
+            "style": "italic"
+          },
+          {
+            "path": "fonts/MapleMono-Bold.woff2",
+            "weight": "700",
+            "style": "normal"
+          },
+          {
+            "path": "fonts/MapleMono-BoldItalic.woff2",
+            "weight": "700",
+            "style": "italic"
+          }
+        ]
       }
     ]
   }

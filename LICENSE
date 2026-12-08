@@ -1,4 +1,4 @@
-MIT License
+MIT License (Theme, Manifest, and Documentation)
 
 Copyright (c) 2026 samwei12
 
@@ -19,6 +19,15 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+---
+
+SIL Open Font License 1.1 (Bundled Font Software)
+
+The font files under `fonts/MapleMono-*.woff2` are unmodified official Maple Mono v7.9
+WOFF2 builds by The Maple Mono Project Authors (https://github.com/subframe7536/maple-font),
+licensed separately under the SIL Open Font License, Version 1.1.
+The full license text is included verbatim in `fonts/OFL-1.1.txt`.
 
 ---
 
